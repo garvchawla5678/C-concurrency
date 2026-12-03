@@ -1,0 +1,13 @@
+# build artifacts
+*.o
+*.d
+concurrency/airport-troubles/airport-troubles
+concurrency/birthday-boy/birthday-boy
+
+# python
+__pycache__/
+*.pyc
+
+# os noise
+.DS_Store
+*~
